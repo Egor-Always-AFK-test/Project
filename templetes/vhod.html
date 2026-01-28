@@ -1,0 +1,34 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход</title> 
+    <link rel="stylesheet" href="/static/css/vhod.css"/>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="meow">
+        <form method="post">
+            <h1>Войти</h1>
+            <div class="milk">
+                <input type="text" placeholder="Имя пользователя" name = 'username' required>
+                <i class='bx bx-user'></i>
+            </div>
+            <div class="milk">
+                <input type="password" placeholder="Пароль" name = 'password' required>
+                <i class='bx bxs-lock-alt' ></i>
+            </div>
+            <div class="leo">
+                <label for=""> <input type="checkbox" name="remember_me">Запомнить меня </label>
+                <a href="/zadpar" style="text-decoration: none">Забыли пароль?</a>
+            </div>
+                <button type="submit" class="btn">Войти</button>
+            <div class="som">
+                <p>У вас нет учетной записи? <a href="/reg" style="text-decoration: none">Регистрироваться</a></p>
+            </div>
+        </form>
+    </div>
+</body> 
+</html>

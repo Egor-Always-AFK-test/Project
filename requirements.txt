@@ -1,0 +1,13 @@
+fastapi[all]
+uvicorn[standard]
+sqlalchemy
+python-multipart
+jinja2
+passlib[bcrypt]
+bcrypt==3.2.0
+
+
+#Что бы скачать все библиотеки от сюда, сделайте виртуальное окружение, а потом в консоли пропишите        pip install -r requirements.txt
+
+
+#что бы запустить сайт, напишите в консоль  python -m uvicorn main:app --reload

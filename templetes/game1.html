@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Найди пару - Игра с уровнями</title>
+    <link rel="stylesheet" href="/static/css/game1.css"/>
+</head>
+<body class="trash">
+    <header class="shapka">
+            <div class="golov">
+         <div class="tityle">
+            <form action="/">
+                <button class="vhod", type="submit">🏠</button>
+            </form>
+            <h1 class="title"> Шаг за шагом </h1>
+                <div class="golova2"> </div>
+                </div>
+            </div>
+         </div>
+ </header>
+<body>
+    <div class="container">
+        <h1>Найди пару</h1>
+        
+        <div class="header">
+            <div class="level-selector">
+                <button class="btn active" data-level="1">Уровень 1 </button>
+                <button class="level-btn" data-level="2">Уровень 2 </button>
+                <button class="level-btn" data-level="3">Уровень 3 </button>
+            </div>
+            
+            <div class="info">
+                Уровень: <span id="currentLevel">1</span>
+            </div>
+        </div>
+        
+        <div class="game-info">
+            <div class="info">
+                Найдено пар: <span id="pairs">0/3</span>
+            </div>
+        </div>
+        
+        <div class="game-board" id="gameBoard">
+        </div>
+        
+        <div class="controls">
+            <button id="restartBtn">Начать заново</button>
+            <button id="newGameBtn">Новая игра</button>
+        </div>
+    </div>
+    
+    <div class="message" id="message">
+        <div class="content">
+            <h2>Поздравляем!</h2>
+            <p>Вы нашли все пары на уровне <span id="finalLevel">1</span>!</p>
+            <button id="playAgainBtn">Играть снова</button>
+        </div>
+    </div>
+
+   <script src="/static/js/game1.js"></script> 
+</body>
+</html>

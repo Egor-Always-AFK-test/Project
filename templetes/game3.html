@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сопоставь картинку и слово</title>
+    <link rel="stylesheet" href="/static/css/game3.css"/>
+</head>
+<body>
+    </head>
+<body class="trash">
+    <header class="shapka">
+            <div class="golov">
+         <div class="tityle">
+            <form action="/">
+                <button class="vhod", type="submit">🏠</button>
+            </form>
+            <h1 class="title"> Шаг за шагом </h1>
+                <div class="golova2"> </div>
+                </div>
+            </div>
+         </div>
+ </header>
+
+    <div class="container">
+        <header>
+            <h1>Сопоставь картинку и слово</h1>
+        </header>
+
+        <div class="level-selector">
+            <div class="level-title">Выберите уровень сложности:</div>
+            <div class="levels">
+                <button class="level-btn easy active" data-level="easy">
+                    Лёгкий
+                </button>
+                <button class="level-btn medium" data-level="medium">
+                    Средний
+                </button>
+                <button class="level-btn hard" data-level="hard">
+                    Сложный
+                </button>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="score-container">
+                <div class="score">0</div>
+                <div class="label">Очки</div>
+            </div>
+            <div class="progress-container">
+                <div class="progress">0/3</div>
+                <div class="label">Сопоставлено</div>
+            </div>
+            <div class="level-info-container">
+                <div class="level-info">Лёгкий</div>
+                <div class="label">Уровень</div>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="pictures-container">
+                <h2 class="section-title">Картинки</h2>
+                <div class="cards-grid easy" id="pictures-grid">
+                </div>
+            </div>
+
+            <div class="words-container">
+                <h2 class="section-title">Слова</h2>
+                <div class="cards-grid easy" id="words-grid">
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn">
+                <i class="fas fa-redo"></i> Новая игра
+            </button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="message" id="win-message">
+        <h2>Поздравляем!</h2>
+        <p>Вы успешно сопоставили все картинки со словами!</p>
+        <p>Ваш счет: <span id="final-score">0</span></p>
+        <button id="play-again-btn" style="margin: 0 auto;">
+            <i class="fas fa-redo"></i> Играть снова
+        </button>
+    </div>
+
+<script src="/static/js/game3.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Шаг за шагом - развитие детей с инвалидностью</title>
+    <link rel="stylesheet" href="/static/css/game2.css"/>
+</head>
+<body class="trash">
+    <header class="shapka">
+            <div class="golov">
+         <div class="tityle">
+            <form action="/">
+                <button class="vhod", type="submit">🏠</button>
+            </form>
+            <h1 class="title"> Шаг за шагом </h1>
+                <div class="golova2"> </div>
+                </div>
+            </div>
+         </div>
+ </header>
+
+ <div class="trach">
+    <div class="golova">
+        <h1>Говорим Весело!</h1>
+        <p>Игра для развития правильного произношения</p>
+    </div>
+
+    <!-- Экран выбора сложности -->
+    <div id="difficultyScreen" class="vso1">
+        <h2>Выбери уровень сложности:</h2>
+        <div class="difficulty-selector">
+            <button class="btn" onclick="startGame('easy')">
+                Легко
+            </button>
+            <button class="btn" onclick="startGame('medium')">
+                Средне
+            </button>
+            <button class="btn" onclick="startGame('hard')">
+                Сложно
+            </button>
+        </div>
+    </div>
+
+    <!-- игра -->
+    <div id="gameScreen" class="osnova">
+        <div class="score">
+            Очков: <span id="score">0</span>
+        </div>
+        
+        <div class="progress" id="progress"></div>
+        
+        <div class="word-image" id="wordImage">
+            ?
+        </div>
+        
+        <div class="current-word" id="currentWord">
+            Слово
+        </div>
+        
+        <div class="status" id="status">
+            Нажми "Слушать" и повтори слово
+        </div>
+        
+        <div class="knopki">
+            <button class="btn1" onclick="listenToSpeech()" id="listenBtn">
+                Слушать
+            </button>
+            <button class="btn2" onclick="repeatWord()" id="repeatBtn">
+                Повтори слово
+            </button>
+            <button class="btn2" onclick="skipWord()" id="skipBtn">
+                Пропустить
+            </button>
+        </div>
+    </div>
+
+    <!-- результаты -->
+    <div id="resultScreen" class="game-screen">
+        <h2>Игра завершена!</h2>
+        <div class="ochki">
+            Твой результат: <span id="finalScore">0</span> из 5
+        </div>
+        <div id="result3" class="result-message"></div>
+        <button class="btn3" onclick="showDifficultyScreen()">
+            Играть снова
+        </button>
+    </div>
+
+<script src="/static/js/game2.js"></script> 
+</body>
+</html>
